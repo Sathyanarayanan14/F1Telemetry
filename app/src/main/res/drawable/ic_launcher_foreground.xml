@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.75"
+        android:scaleY="0.75"
+        android:translateX="13.5"
+        android:translateY="13.5">
+        <!-- F1 Car Nosecone & Front Wing in F1 Red -->
+        <path
+            android:fillColor="#E10600"
+            android:pathData="M54,18 L63,45 L78,56 L78,64 L65,60 L62,75 L54,82 L46,75 L43,60 L30,64 L30,56 L45,45 Z" />
+        <!-- Front wing main plane & endplates -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M24,58 L84,58 L84,62 L24,62 Z" />
+        <path
+            android:fillColor="#E10600"
+            android:pathData="M22,54 L26,54 L26,66 L22,66 Z" />
+        <path
+            android:fillColor="#E10600"
+            android:pathData="M82,54 L86,54 L86,66 L82,66 Z" />
+        <!-- Cockpit & Halo -->
+        <path
+            android:fillColor="#0D1117"
+            android:pathData="M51,32 L57,32 L55,48 L53,48 Z" />
+        <path
+            android:fillColor="#38BDF8"
+            android:strokeColor="#38BDF8"
+            android:strokeWidth="1.5"
+            android:pathData="M48,46 C48,42 60,42 60,46" />
+
+        <!-- Live Telemetry Pulse Line (Neon Cyan) -->
+        <path
+            android:strokeColor="#00F0FF"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M16,50 L34,50 L40,36 L46,62 L52,42 L56,54 L62,50 L92,50" />
+
+        <!-- Radio Comms Antenna Waves (Team Radio Engineer) -->
+        <path
+            android:strokeColor="#00F0FF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:pathData="M45,22 C50,18 58,18 63,22" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:pathData="M40,16 C48,11 60,11 68,16" />
+    </group>
+</vector>
